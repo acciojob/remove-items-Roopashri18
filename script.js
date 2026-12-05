@@ -1,7 +1,9 @@
-//your JS code here. If required.
 const colorSelect = document.getElementById("colorSelect");
-const button = document.querySelector('input[type="button"]');
+const removeButton = document.querySelector('input[type="button"]');
 
-button.addEventListener("click", function() {
-    colorSelect.remove(colorSelect.selectedIndex);
+removeButton.addEventListener("click", function () {
+    // Remove the currently selected option
+    if (colorSelect.selectedIndex >= 0) {
+        colorSelect.remove(colorSelect.selectedIndex);
+    }
 });
